@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eng. Bilal Ahmad | Portfolio</title>
+
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="slideSound" src="flip.mp3"></audio>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <button onclick="startPortfolio()">Explore Portfolio →</button>
+  </div>
+</section>
+
+<!-- SLIDER -->
+<div class="portfolio" id="portfolio">
+  <div class="slider" id="slider">
+
+    <!-- PANEL 1 INTRO -->
+    <section class="panel intro-panel">
+
+  <div class="intro-container">
+
+    <!-- TOP BADGE -->
+    <div class="intro-top">
+      <span class="badge">👋 Hi There</span>
+    </div>
+
+    <!-- CENTER CONTENT -->
+    <div class="intro-middle">
+      <h2>I am <span>Eng. Bilal Ahmad</span></h2>
+
+      <p>
+        Experienced Document
+        Controller with a proven track record in 
+        managing large-scale infrastructure 
+        documentation, including projects valued at 
+        SAR 230M. Skilled in version control, 
+        consultant coordination, and workflow 
+        optimization, delivering precise and 
+        compliant engineering documentation.
+      </p>
+    </div>
+
+    <!-- BOTTOM SECTION -->
+    <div class="intro-bottom">
+
+      <div class="social-icons">
+        <a href="https://www.linkedin.com/in/eng-bilal-045205336?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank"><i class='bx bxl-linkedin'></i></a>
+        <a href="https://wa.me/+966537134152" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+        <a href="mailto:eng.muhammadbilal2023@gmail.com"><i class='bx bx-envelope'></i></a>
+      </div>
+
+      <div class="panel-buttons">
+        <button onclick="goHome()">Back Home</button>
+        <button onclick="next()">Next →</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+    <!-- PANEL 2 EXPERIENCE -->
+    <section class="panel">
+      <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="card reveal">
+          <h3>Nam Arabia Co – Saudi Arabia (2025 - 2026) Present</h3>
+          <p>Site Document Controller on 25 Million Construction Project</p>
+          <p>NHC - Makkah Gate Project </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>Nam Arabia Co – Saudi Arabia (2023 - 2025)</h3>
+          <p>Site Document Controller on 80 Million Construction Project</p>
+          <p>NHC - Al Hamadaniyah Project </p>
+        </div>
+
+        <div class="card reveal">
+          <h3>DESCON ENGINEERING – Pakistan (2020 - 2021)</h3>
+          <p>Assitant Mechanical Engineer</p>
+          <p>Toyota Port Qasim Plant (Indus Motor Company), Karachi</p>
+
+        </div>
+
+        <div class="panel-buttons">
+          <button onclick="prev()">← Back</button>
+          <button onclick="next()">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 3 SERVICES -->
+    <section class="panel">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+
+        <div class="services-grid">
+
+          <div class="service-card reveal">
+            <i class='bx bx-layer'></i>
+            <h3>AUTOCAD</h3>
+            <p>Providing AutoCAD drawing assistance for layouts</p>
+          </div>
+
+          <div class="service-card reveal">
+            <i class='bx bx-line-chart'></i>
+            <h3>Project Tracking Systems</h3>
+            <p>Smart dashboards & monitoring systems.</p>
+          </div>
+
+          <div class="service-card reveal">
+            <i class='bx bx-data'></i>
+            <h3>ERP Systems</h3>
+            <p>Billing, reporting & automation solutions.</p>
+          </div>
+
+        </div>
+
+        <div class="panel-buttons">
+          <button onclick="prev()">← Back</button>
+          <button onclick="next()">Next →</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL 4 PROJECTS -->
+    <section class="panel stats-panel">
+
+  <div class="container center">
+
+    <h2 class="section-title">Experience in Numbers</h2>
+
+    <div class="stats-grid">
+
+      <!-- CLIENTS -->
+      <div class="stat-card">
+        <div class="icon-wrapper">
+          <i class='bx bx-group'></i>
+        </div>
+        <h3 class="counter" data-target="183">0</h3>
+        <p>Clients / Consultants</p>
+      </div>
+
+      <!-- FILES -->
+      <div class="stat-card">
+        <div class="icon-wrapper">
+          <i class='bx bx-folder'></i>
+        </div>
+        <h3 class="counter" data-target="115800">0</h3>
+        <p>Project Files Managed</p>
+      </div>
+
+    </div>
+
+    <div class="panel-buttons">
+      <button onclick="prev()">← Back</button>
+      <button onclick="goHome()">Back Home</button>
+    </div>
+
+  </div>
+
+</section>
+
+  </div>
+
+  <!-- DOT NAVIGATION -->
+  <div class="dots">
+    <span onclick="goTo(0)"></span>
+    <span onclick="goTo(1)"></span>
+    <span onclick="goTo(2)"></span>
+    <span onclick="goTo(3)"></span>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
